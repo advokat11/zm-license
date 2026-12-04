@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZM License</string>
+    <string name="module_desc">Разблокирует подписку ZenMoney (Plus): hooks iib.o/w/u + PluginSubscriptionHelper. Только для своей сборки 26.10 (1113).</string>
+</resources>

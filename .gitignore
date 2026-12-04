@@ -1,0 +1,16 @@
+# build output
+build/
+*.iml
+.gradle/
+local.properties
+
+# downloaded toolchain (scripts/build.ps1)
+tools/
+
+# signing material
+*.keystore
+*.jks
+
+# os junk
+.DS_Store
+Thumbs.db
